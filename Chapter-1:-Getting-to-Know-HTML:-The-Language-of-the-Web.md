@@ -1,1 +1,9 @@
-TBD
+HTML: HyperText Markup Language  
+Things happened when clicking on a link: 
+- web browser sends a request to web servers  
+- web server find the html file for the request  
+- web server sends the html file back to the web browser
+- web browser displays the html file in its window  
+
+Markup language vs WYSIWYG (what-you-see-is-what-you-get):  
+WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.   

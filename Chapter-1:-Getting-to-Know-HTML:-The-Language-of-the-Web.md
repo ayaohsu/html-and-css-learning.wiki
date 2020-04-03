@@ -1,4 +1,5 @@
 HTML: HyperText Markup Language  
+
 Things happened when clicking on a link: 
 - web browser sends a request to web servers  
 - web server find the html file for the request  

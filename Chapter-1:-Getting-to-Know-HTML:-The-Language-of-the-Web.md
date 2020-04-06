@@ -8,3 +8,5 @@ Things happened when clicking on a link:
 
 Markup language vs WYSIWYG (what-you-see-is-what-you-get):  
 WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.   
+
+**Element** = Opening tag + content + closing tag  

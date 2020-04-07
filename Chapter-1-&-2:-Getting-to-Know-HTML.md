@@ -1,4 +1,8 @@
 HTML: HyperText Markup Language  
+HTML defines the **structure** of a web page.
+
+CSS: Cascading Style Sheets
+CSS controls the presentation of the HTML.  
 
 Things happened when clicking on a link: 
 - web browser sends a request to web servers  
@@ -10,3 +14,7 @@ Markup language vs WYSIWYG (what-you-see-is-what-you-get):
 WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.   
 
 **Element** = Opening tag + content + closing tag  
+**Attribute** of an element provides additional information about an element.  
+
+### Elements
+`<a>`: a elements represent links to another page. The `href` attribute specifies a destination of the link.  

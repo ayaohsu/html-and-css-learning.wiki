@@ -17,4 +17,4 @@ WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.
 **Attribute** of an element provides additional information about an element.  
 
 ### Elements
-`<a>`: a elements represent links to another page. The `href` attribute specifies a destination of the link.  
+`<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.  

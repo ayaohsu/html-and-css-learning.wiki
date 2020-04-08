@@ -17,5 +17,5 @@ WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.
 **Attribute** of an element provides additional information about an element.  
 
 ### Elements
-`<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.
+`<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.  
 Organize your html files and resources. Create a structure that makes sense (ex: hierarchical structure for html files and a folder for images). You don't want to re-arrange and change the paths while your website grows.  

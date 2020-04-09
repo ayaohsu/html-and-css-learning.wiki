@@ -16,6 +16,8 @@ WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.
 **Element** = Opening tag + content + closing tag  
 **Attribute** of an element provides additional information about an element.  
 
+*When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.  
+
 ### Elements
 `<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.  
 
@@ -30,10 +32,8 @@ It will display double quotes on browsers. However, the difference from using a 
 `<blockquote>`: used to display longer quotes. It is almost like a new paragraph with indents. It is a block element. It will look like:  
 
       堅強起來  
-      才不會失去溫柔  
+      才不會失去溫柔    
 
-
-*When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.   
 
 `<br>`: to insert a linebreak. It's an element without any content. Hence it does not need to have a closing tag (`</br>`). This is called a *void element*.  
 

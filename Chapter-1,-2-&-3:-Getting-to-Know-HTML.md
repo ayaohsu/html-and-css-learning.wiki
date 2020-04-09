@@ -21,12 +21,20 @@ WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.
 
 Organize your html files and resources. Create a structure that makes sense (ex: hierarchical structure for html files and a folder for images). You don't want to re-arrange and change the paths while your website grows.  
 
-`<q>`: indicates a quote. For example: `<q>A ship in port is safe, but that is not what ships are built for.</q>`  
+`<q>`: indicates a quote. It is an inline element. For example: `<q>A ship in port is safe, but that is not what ships are built for.</q>`  
 It will display double quotes on browsers. However, the difference from using a double quote character is:
 - Using a double quote is not necessarily for an actual quote.  
 - If you are using non-English languages, other methods might be used.  
 - Good to have it as structure than just characters. For example it might be useful for a search engine that scours the Web to look for pages with quotes.  
 
-`blockquote`: used to display longer quotes. It create have a new line for the long quote. It will look like:  
+`<blockquote>`: used to display longer quotes. It is almost like a new paragraph with indents. It is a block element. It will look like:  
+
       堅強起來  
       才不會失去溫柔  
+
+* When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.  
+
+`<br>`: to insert a linebreak. It's an element without any content. Hence it does not need to have a closing tag (`</br>`). This is called a *void element*.  
+
+`<li>`: to indicate a list item.  
+`<ol>` or `<ul>`: to indicate if it is an order list or unordered list. Ordered lists have number index, while unordered lists have dots (in FireFox).  

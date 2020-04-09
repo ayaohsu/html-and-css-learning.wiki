@@ -27,7 +27,6 @@ It will display double quotes on browsers. However, the difference from using a 
 - If you are using non-English languages, other methods might be used.  
 - Good to have it as structure than just characters. For example it might be useful for a search engine that scours the Web to look for pages with quotes.  
 
-`blockquote`: used to display longer quotes. It create have a new line for the long quote. Ex:
-
-堅強起來  
-才不會失去溫柔  
+`blockquote`: used to display longer quotes. It create have a new line for the long quote. It will look like:  
+      堅強起來  
+      才不會失去溫柔  

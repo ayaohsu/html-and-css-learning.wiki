@@ -32,7 +32,8 @@ It will display double quotes on browsers. However, the difference from using a 
       堅強起來  
       才不會失去溫柔  
 
-* When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.  
+
+*When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.   
 
 `<br>`: to insert a linebreak. It's an element without any content. Hence it does not need to have a closing tag (`</br>`). This is called a *void element*.  
 

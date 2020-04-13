@@ -17,8 +17,9 @@ WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.
 **Attribute** of an element provides additional information about an element.  
 
 When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.  
+Also note that "&" is always the beginning of a code entity
 
-__Character entities__ are used to handle special characters. Ex: `&lt;` for "<" and `&gt;` for ">".  
+__Character entities__ are used to handle special characters. Ex: `&lt;` for "<" and `&gt;` for ">". Also note that "&" is used for the beginning of all the character entities, so you will have to use `&amp;` to really have it in your content.   
 
 ### Elements
 `<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.  

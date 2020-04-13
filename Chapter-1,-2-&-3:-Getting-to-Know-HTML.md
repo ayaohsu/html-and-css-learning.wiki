@@ -18,6 +18,8 @@ WYSWYG: sort of like visual basic, or RDEL. It hides the markup language.
 
 When you design your web pages, you typically start with the bigger chunks (the block elements) and then add in the inline elements as you refine the page.  
 
+__Character entities__ are used to handle special characters. Ex: `&lt;` for "<" and `&gt;` for ">".  
+
 ### Elements
 `<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.  
 
@@ -39,3 +41,4 @@ It will display double quotes on browsers. However, the difference from using a 
 
 `<li>`: to indicate a list item.  
 `<ol>` or `<ul>`: to indicate if it is an order list or unordered list. Ordered lists have number index, while unordered lists have dots (in FireFox).  
+

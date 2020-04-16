@@ -1,10 +1,12 @@
-URL (uniform resource locator):
+__URL__ (uniform resource locator):
+```
 http://www.starbuzzcoffee.com/index.html  
-- http: the protocal needed to retrieve the resource. It's a simple request/response protocal    
-- website name 
+```
+- http: the __protocal__ needed to retrieve the resource. It's a simple request/response protocal    
+- __website name__ 
   - server name: `www` for world wide web server, `ftp` for FTP server, etc.  
   - domain name: starbuzzcoffee.com  
-- absolute path for the resource web page (index.html)   
+- __absolute path__ for the resource web page (index.html)   
 
 Currently `www` becomes optional because world wide web servers became the predominant traffic on the internet. More and more site does not have this server prefix.  
 

@@ -22,7 +22,7 @@ Also note that "&" is always the beginning of a code entity
 __Character entities__ are used to handle special characters. Ex: `&lt;` for "<" and `&gt;` for ">". Also note that "&" is used for the beginning of all the character entities, so you will have to use `&amp;` to really have it in your content.   
 
 ### Elements
-`<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link.  
+`<a>`: a elements represent links to another page. The `href` attribute (hypertext reference) specifies a destination of the link. The `title` attribute represents a tooltip.   
 
 Organize your html files and resources. Create a structure that makes sense (ex: hierarchical structure for html files and a folder for images). You don't want to re-arrange and change the paths while your website grows.  
 

@@ -7,7 +7,7 @@ For logo or simple image, use PNG or GIF. It is a lossless format. They usually 
 2. The browser renders the HTML, without the images yet.  
 2. The browser sends a request for each image it needs to retrieve. Usually it makes requests for the multiple images at the same time.   
 
-### <img> element
+### img element
 It's an inline element, with no line break. It's a void element.   
 ```
 <img src="my_profile_picture.jpeg" alt="profile picture">

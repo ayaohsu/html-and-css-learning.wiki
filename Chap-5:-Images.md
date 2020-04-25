@@ -13,8 +13,10 @@ It's an inline element, with no line break. It's a void element.
 <img src="my_profile_picture.jpeg" alt="profile picture">
 ```
 
-__width and height attributes__ tells the browser the layout of the image in pixels. However, we don't want to have a large image to load and resize it with these properties. First it affects the loading time of the website (larger file to transfer), and secondly it takes more space in user's device.  
+__width and height attributes__ tells the browser the layout of the image in pixels. However, we don't want to have a large image to load and resize it with these properties. First it affects the loading time of the website (larger file to transfer), and secondly it takes more space in user's device.   
 We need to use a photo editing application to resize those big images.  
+The width and height attributes are to make browsers aware how much space to reserve for the image. They should match the actual width and height of the image if used.  
+
 
 ### Layouts
 Most people set their browsers to somewhere between 800 - 1280 pixels wide. So around 800 pixels is a good rule of thumb for the maximum width of your images.   

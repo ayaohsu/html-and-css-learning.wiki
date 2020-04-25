@@ -10,5 +10,5 @@ For logo or simple image, use PNG or GIF. It is a lossless format. They usually 
 ### <img> element
 It's an inline element, with no line break. It's a void element.   
 ```
-<img src="my_profile_picture.jpeg">
+<img src="my_profile_picture.jpeg" alt="profile picture">
 ```

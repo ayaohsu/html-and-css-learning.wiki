@@ -49,3 +49,8 @@ HTML 3 (1995): the browser war between Internet Explorer and Netscape browser. Y
 HTML 4 (1998): World Wide Web Consortium (W3C) wants to bring one HTML to rule them all. Their plan is to have HTML for structure and CSS for presentation and convince the browser companies that it's for the best interests for everyone. HTML 4.01 satisfies this.  
 
 HTML 5 (2009): With features for blog-like elements, new video and graphic capacities, and capacities for web applications, HTML 5 has become the standard, as developers want to have their web pages to be more like applications than documents.  
+
+To specify that this html file is using the newest standard, which is HTML 5: 
+```
+<!doctype html>
+```

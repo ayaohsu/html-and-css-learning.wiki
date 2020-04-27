@@ -43,3 +43,9 @@ It will display double quotes on browsers. However, the difference from using a 
 `<li>`: to indicate a list item.  
 `<ol>` or `<ul>`: to indicate if it is an order list or unordered list. Ordered lists have number index, while unordered lists have dots (in FireFox).  
 
+### Versions
+HTML 3 (1995): the browser war between Internet Explorer and Netscape browser. You usually need to write two versions of HTML for each browser.  
+
+HTML 4 (1998): World Wide Web Consortium (W3C) wants to bring one HTML to rule them all. Their plan is to have HTML for structure and CSS for presentation and convince the browser companies that it's for the best interests for everyone. HTML 4.01 satisfies this.  
+
+HTML 5 (2009): With features for blog-like elements, new video and graphic capacities, and capacities for web applications, HTML 5 has become the standard, as developers want to have their web pages to be more like applications than documents.  

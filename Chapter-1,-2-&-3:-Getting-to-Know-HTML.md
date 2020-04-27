@@ -54,3 +54,4 @@ To specify that this html file is using the newest standard, which is HTML 5:
 ```
 <!doctype html>
 ```
+It means all the following standard versions (HTML 6, HTML 7, HTML 20 ...) need to be **backward compatible**. 

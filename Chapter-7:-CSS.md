@@ -18,7 +18,7 @@ To use CSS:
 ```
 
 Terminology:
-- **Rule**: has one or more **selectors** to select which element/id to apply properties (`Arial`) the **style** (`font-family`)  
+- **Rule**: has one or more **selectors** to select which elements to apply properties (`Arial`) the **style** (`font-family`)  
 - **Class**: used in both HTML and CSS to define a group of elements and apply styles to the group.  
 
 Inheritance:  

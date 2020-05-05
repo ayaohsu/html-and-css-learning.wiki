@@ -18,4 +18,4 @@ To use CSS:
 ```
 
 Terminology:
-- **rule**: has one or more **selectors** to select which element/id to apply the **style **(ex: `font-family`)  
+- **Rule**: has one or more **selectors** to select which element/id to apply the **style** (ex: `font-family`)  

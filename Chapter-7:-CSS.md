@@ -24,3 +24,5 @@ Terminology:
 Inheritance:  
 - Some styles can be inherited; the child elements automatically get the style without specifying in CSS. Ex: setting a font in `<p>` will apply to all the inline child elements in paragraphs.  
 - Inheritance can be overridden. In CSS, the most specific rule is always used.  
+
+CSS validator: https://jigsaw.w3.org/css-validator/  

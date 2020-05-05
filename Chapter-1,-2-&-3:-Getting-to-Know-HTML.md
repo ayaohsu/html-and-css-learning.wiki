@@ -56,4 +56,9 @@ To specify that this html file is using the newest standard, which is HTML 5:
 ```
 It means all the following standard versions (HTML 6, HTML 7, HTML 20 ...) need to be **backward compatible**.  
 
+To specify the character encoding of HTML texts:  
+```
+<meta charset="utf-8">
+```
+
 W3C provides a [validator](https://validator.w3.org/) for checking HTML syntax.  

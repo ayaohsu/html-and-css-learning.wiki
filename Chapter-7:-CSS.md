@@ -16,3 +16,6 @@ To use CSS:
     <link type="text/css" rel="stylesheet" href="../style.css">
 </head>
 ```
+
+Terminology:
+- **rule**: has one or more **selectors** to select which element/id to apply the **style **(ex: `font-family`)  

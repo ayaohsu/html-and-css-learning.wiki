@@ -54,10 +54,13 @@ Font size specifies how much pixel is the height of the characters.
 ```
 Or it can specify how big of the size, relative to the parent element.
 ```
-body: { 
-        font-size: 12px;
-}
-h1: {
-        font-size: 150%;
-}
+body: { font-size: 12px; }
+h1:   { font-size: 150%; }
+```
+Or it can use a default size (x-small, small, medium, etc.)  
+Suggestion: use a default size for the body, and then use a percentage of others.  
+```
+body:  { font-size: small; }
+h1:    { font-size: 150%; }
+h2:    { font-size: 120%; }
 ```

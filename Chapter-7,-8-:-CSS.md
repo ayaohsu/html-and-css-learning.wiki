@@ -36,7 +36,7 @@ A priority list of the fonts to be used. If a font is not supported by the user'
   - cursive  
   - fantasy  
 ```
-font-family: Verdana, Geneva, "Arial Black", sans-serif;
+        font-family: Verdana, Geneva, "Arial Black", sans-serif;
 ```
 To use a new font, a web open font file (.woff) contains everything a modern browser needs to know to render the font.
 Use a built-in `font-face` rule in CSS to locate the file.    
@@ -50,14 +50,14 @@ Use a built-in `font-face` rule in CSS to locate the file.
 #### font size
 Font size specifies how much pixel is the height of the characters.  
 ```
-font-size: 14px;
+        font-size: 14px;
 ```
 Or it can specify how big of the size, relative to the parent element.
 ```
 body: { 
-font-size: 12px;
+        font-size: 12px;
 }
 h1: {
-font-size: 150%;
+        font-size: 150%;
 }
 ```

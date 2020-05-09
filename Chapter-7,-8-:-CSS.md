@@ -37,7 +37,8 @@ CSS validator: https://jigsaw.w3.org/css-validator/
 ```
 font-family: Verdana, Geneva, "Arial Black", sans-serif;
 ```
-To use a new font, a web open font file (.woff) contains everything a modern browser needs to know to render the font.  
+To use a new font, a web open font file (.woff) contains everything a modern browser needs to know to render the font.
+Use a built-in `font-face` rule in CSS to locate the file.    
 ```
 @font-face {
 	font-family: "Emblema One";

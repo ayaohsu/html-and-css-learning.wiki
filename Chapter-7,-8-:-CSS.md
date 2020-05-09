@@ -28,7 +28,8 @@ Inheritance:
 CSS validator: https://jigsaw.w3.org/css-validator/  
 
 ### Styles
-- font family: a priority list of the fonts to be used. If a font is not supported by the user's device, the next font will be used. Different font families:  
+#### font family 
+A priority list of the fonts to be used. If a font is not supported by the user's device, the next font will be used. Different font families:  
   - serif  
   - sans-serif  
   - monospace  
@@ -43,5 +44,20 @@ Use a built-in `font-face` rule in CSS to locate the file.
 @font-face {
 	font-family: "Emblema One";
 	src: url(EmblemaOne-Regular.woff); 
+}
+```
+
+#### font size
+Font size specifies how much pixel is the height of the characters.  
+```
+font-size: 14px;
+```
+Or it can specify how big of the size, relative to the parent element.
+```
+body: { 
+font-size: 12px;
+}
+h1: {
+font-size: 150%;
 }
 ```

@@ -26,3 +26,21 @@ Inheritance:
 - Inheritance can be overridden. In CSS, the most specific rule is always used.  
 
 CSS validator: https://jigsaw.w3.org/css-validator/  
+
+### Styles
+- font family: a priority list of the fonts to be used. If a font is not supported by the user's device, the next font will be used. Different font families:  
+  - serif  
+  - sans-serif  
+  - monospace  
+  - cursive  
+  - fantasy  
+```
+font-family: Verdana, Geneva, "Arial Black", sans-serif;
+```
+To use a new font, a web open font file (.woff) contains everything a modern browser needs to know to render the font.  
+```
+@font-face {
+	font-family: "Emblema One";
+	src: url(EmblemaOne-Regular.woff); 
+}
+```

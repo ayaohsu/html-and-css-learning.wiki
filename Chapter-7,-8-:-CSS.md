@@ -66,6 +66,7 @@ h2    { font-size: 120%; }
 ```
 
 #### color
+It controls all foreground color, including the text and the border.  
 - Specify color by color name (about 150 different color names)  
 ```
 body { background-color: silver; }

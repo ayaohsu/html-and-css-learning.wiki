@@ -20,6 +20,13 @@ To use CSS:
 Terminology:
 - **Rule**: has one or more **selectors** to select which elements to apply properties (`Arial`) the **style** (`font-family`)  
 - **Class**: used in both HTML and CSS to define a group of elements and apply styles to the group.  
+```
+/* In HTML */
+<p class="coffee vegan">
+
+/* In CSS */
+.coffee { color: maroon; }
+```
 
 Inheritance:  
 - Some styles can be inherited; the child elements automatically get the style without specifying in CSS. Ex: setting a font in `<p>` will apply to all the inline child elements in paragraphs.  

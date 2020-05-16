@@ -54,13 +54,29 @@ Font size specifies how much pixel is the height of the characters.
 ```
 Or it can specify how big of the size, relative to the parent element.
 ```
-body: { font-size: 12px; }
-h1:   { font-size: 150%; }
+body { font-size: 12px; }
+h1   { font-size: 150%; }
 ```
 Or it can use a default size (x-small, small, medium, etc.)  
 Suggestion: use a default size for the body, and then use a percentage of others.  
 ```
-body:  { font-size: small; }
-h1:    { font-size: 150%; }
-h2:    { font-size: 120%; }
+body  { font-size: small; }
+h1    { font-size: 150%; }
+h2    { font-size: 120%; }
+```
+
+#### color
+- Specify color by color name (about 150 different color names)  
+```
+body { background-color: silver; }
+```
+- Specify color in red, green, blue values  
+  - The hex code is combined with red, green and blue value, each one with 2 digits (1 byte)  
+  - Usually the translation to hex code can be found in a color chart or an application like Photoshop Elements.  
+  - "Web-safe colors" are more of an outdated concept since most users now have computers display millions of colors.  
+```
+body { background-color: rgb(80%, 40%, 0%); }
+body { background-color: rgb(204, 102, 0); }
+
+body { background-color: #cc6600; }
 ```

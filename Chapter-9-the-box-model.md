@@ -85,6 +85,7 @@ To select **descendants**:
 .artist {
     font-weight: bold;
 }
+```
 
 **Pseudo-Class**
 ```

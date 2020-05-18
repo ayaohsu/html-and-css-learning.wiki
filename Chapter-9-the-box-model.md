@@ -43,3 +43,59 @@ We can tailor different styles applying to different types of devices. Two ways 
 }
 
 ```
+
+### Divs and Spans
+**Div** is an element to divide the web page into logical sections for clarity and styling. It is an element which does not have its own look on the web page. It is a pure container. 
+```
+#elixir {
+    border-color:   #007e7e;
+    border-width:   2px;
+    border-style:   solid;
+    padding:        0px 20px 20px 20px;
+    width:          200px;
+    line-height:         1;
+    background-image:    url(images/cocktail.gif);
+    background-repeat:   repeat-x;
+    background-position: top;
+    margin-left: 20px;
+    text-align: center;
+}
+```
+- width: the width of the content (not including padding, border and margin). The default width is auto (it 'fills whatever space is available').  
+- text-align: it aligns all the inline elements. And also inherited by the block elements.  
+
+To select **descendants**: 
+```
+/* this selects all h2 elements inside exlixir div */
+#elixir h2 {
+    color: black;
+}
+```
+
+**Span** is used to logically separate the inline elements.  
+```
+<!-- html -->
+<li><span class="cd">Buddha Bar</span>, <span class="artist">Claude Challe</span></li>
+
+/* css */
+.cd {
+    font-style: italic;
+}
+
+.artist {
+    font-weight: bold;
+}
+
+**Pseudo-Class**
+```
+a:link {
+    color: green;
+}
+a:visited {
+    color: red;
+}
+a:hover {
+    color: yellow;
+}
+```
+```
